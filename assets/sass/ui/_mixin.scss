@@ -1,0 +1,28 @@
+@mixin title($color,$weight){
+    font-size: 50px;
+    color: $color;
+    font-weight: $weight;
+
+    @media (max-width: 1399px) 
+    {
+        font-size: 40px;
+    }
+
+
+}
+@mixin content($colour, $weight){
+    font-size: 50px;
+    color: $colour;
+    font-weight: 700;
+}
+@mixin text($size,$colour,$weight){
+    font-size: 25px;
+    color: $colour;
+    font-weight: $weight;
+    
+    @media (max-width: 1399px) 
+    {
+        font-size: 18px;
+    }
+
+}
